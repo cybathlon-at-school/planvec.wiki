@@ -20,3 +20,14 @@ Note: This works for a **pyenv** / **pipenv** setup as we use it.
   ```
   Note that the assets folder needs to contain 'planvec-theme.xml' and 'custom.css'. It can also hold a planvec.ui file, however this one is 
 converted to a .py file before anyway, so this is only for backup and not used by the application.
+
+  The final command running auto-py-to-exe should be something along
+  ```
+  pyinstaller --noconfirm --onefile --windowed --add-data "/home/juniors/code/planvec/assets:assets/"  "/home/juniors/code/planvec/main.py"
+  ```
+
+3) **Run the application**
+  From the repository root, simply run on linux
+   ```
+   ./output/main
+   ```
