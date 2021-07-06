@@ -4,7 +4,7 @@ To be able to use the ui elements nicely from within python (with code completio
 
 To convert the planvec.ui file to a planvec_ui.py file, use 
 ```
-pyuic5 -x planvec.ui -o planvec.py
+pyuic5 -x planvec.ui -o planvec_ui.py
 ```
 Check the official guide / documentation for this [here](https://doc.bccnsoft.com/docs/PyQt5/designer.html).
 
