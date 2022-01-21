@@ -12,4 +12,5 @@ Check the official guide / documentation for this [here](https://doc.bccnsoft.co
 1) Export the planvec.ui file from QtCreator
 2) Copy the file to the REPO_ROOT/assets folder.
 3) Run the command above to generate the planvec.py file.
-4) Move planvec.py to REPO_ROOT/planvec/gui.
+4) Move planvec.py to REPO_ROOT/planvec/gui/ui_generated.
+5) Adjust the failing import statement 'import res_rc' to 'from . import res_rc' 
