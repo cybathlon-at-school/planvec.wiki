@@ -23,7 +23,7 @@ converted to a .py file before anyway, so this is only for backup and not used b
 
   The final command running auto-py-to-exe should be something along
   ```
-  pyinstaller --noconfirm --onefile --windowed --add-data "/home/juniors/code/planvec/assets:assets/"  "/home/juniors/code/planvec/main.py"
+  pyinstaller --noconfirm --onefile --windowed --add-data "/home/matt/code/planvec/assets:assets/"  "main.py"
   ```
 
 3) **Run the application**
